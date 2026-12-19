@@ -4,7 +4,7 @@ A practice project where I cleaned retail transaction data, segmented customers
 using RFM analysis, and built an interactive 3-page Power BI dashboard.
 
 > **Note:** This is a learning project. I followed a YouTube tutorial
-> ([Video title / link here]) and then added my own design and improvements.
+> Complete Data Analyst project SQL, Python, power bi(Full Tutorial) by Mansi Goel and then added my own design and improvements.
 > The IKEA branding is only for dashboard design practice. The data is a public
 > retail dataset, not real IKEA data.
 
